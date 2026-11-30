@@ -1,0 +1,53 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Chapter 5: Property management and automation</title>
+</head>
+<body>
+    <h1>Property management and automation</h1>
+    <p>As an installer it is very important that whenever you are setting up a device preferably set it up initially from the homeowner’s smart phone. If for whatever reason you don’t have the homeowner’s phone available and you happen to have to set up the lock on your phone, make sure to register the homeowner as an owner on the guest list and remember the homeowner to have you removed to avoid any misunderstandings or have authentication issues down the road.</p>
+    <p>The setup process will change whether you are setting a first generation of smart lock or a second generation.</p>
+    <p>The Yale Assure 2 smart lock second generation will have the setup QR code labelled to the right side of the battery compartment:</p>
+    <img src="images/assureQR.png" width="225" height="350">
+    <p>Within the app, you will tap the three line menu (☰) on the top left corner, and select “Set up new device”</p>
+    <img src="images/set up new device.png" width="300" height="300">
+    <p>Which will prompt you to scan a QR code</p>
+    <img src="images/scan.png" width="300" height="300">
+    <p>From here, it will be smooth sailing and following the prompts should be fairly intuitive with only 4 bugs that are worth mentioning that might manifest:</p>
+    <ol type="1">
+        <li><b>“Enter” buttons not populating: </b>in some steps the submit/enter/continue buttons might not appear immediately. When this happens sometimes it is downloading stuff into the lock, just wait for about a minute or two and they should populate.</li>
+        <li><b>HomeKit loop: </b>When going through the HomeKit setup, if your device to skip it might loop back to the HomeKit setup page. If you ever find yourself stuck trying to skip it in an infinite loop, just force-close the app and open it again.</li>
+        <li><b>Samsung incompatibility: </b>Some Samsung smart phones don’t allow for setup to be completed due to incompatibility. When this happens, set up the lock with an iPhone then send the user invitation to the phone number of the Samsung device which will be used to manage the lock.</li>
+        <li><b>Perpetual circle of death: </b>When the lock is ready to pair, the numbers on the keypad should spin in a clockwise motion. After setting up the lock this should not continue, but if it does…</li>
+            <ol type="1">
+                <li>Press and hold the passage mode button until the number 1 and the gear (⚙) light up.</li>
+                <li>Press the Yale logo (after this it should correct the issue).</li>
+                <li>If this doesn’t correct the issue, factory reset the lock and set it up again. </li>
+            </ol>
+    </ol>
+    <p>If you are going to be installing and setting up on of the older models, you must first create the master code (it will be the first prompt that the lock will ask you for). And then register the smart module by:</p>
+    <ol type="1">
+        <li>Entering the master code followed by the gear symbol (⚙).</li>
+        <li>Entering 7 + ⚙.</li>
+        <li>Entering 1 + ⚙ (if it is a Wi-Fi module) or 3 + ⚙ (if it is a Bluetooth module).</li>
+    </ol>
+    <dl style="color:red">
+        <dt>NOTE:</dt>
+        <dd>the number 3 will say (exit the wireless network), this can be misleading. That is okay, just continue.</dd>
+    </dl>
+    <p>Then scan the QR code on the smart module (similar to the process you would follow for the assure 2):</p>
+    <img src="images/moduleQR.png" width="500" height="300">
+    <p>And finish the prompts. </p>
+    <p>After this you can set up the lock on:</p>
+    <ul>
+        <li><b>Airbnb: </b>for automatic code generation when Airbnb guests book the residence on your Airbnb listing.</li>
+        <li><b>IFTTT:</b>for more complex and personalized automation like having LED lights turn on when a specific user arrives at the house.</li>
+        <li>Configure the <b>lock settings</b> to your choosing with features such as auto-lock, auto-unlock, door ajar alerts, etc.</li>
+    </ul>
+    <p>For more on specific features here is the official app guide PDF by Yale:</p>
+    <a href="https://www.yalehome.com/ae/download-center/yale-access-range/yale-access-app/Yale%20Access%20App%20Guide.pdf" target="_blank" title="https://www.yalehome.com/ae/download-center/yale-access-range/yale-access-app/Yale%20Access%20App%20Guide.pdf">https://www.yalehome.com/ae/download-center/yale-access-range/yale-access-app/Yale%20Access%20App%20Guide.pdf</a>
+    <p>In the future I will be adding a Wi-Fi and connectivity troubleshooting section to this page.</p>
+
+</body>
+
+</html>
